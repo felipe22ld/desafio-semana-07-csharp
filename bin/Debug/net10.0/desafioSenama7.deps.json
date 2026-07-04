@@ -1,0 +1,23 @@
+{
+  "runtimeTarget": {
+    "name": ".NETCoreApp,Version=v10.0",
+    "signature": ""
+  },
+  "compilationOptions": {},
+  "targets": {
+    ".NETCoreApp,Version=v10.0": {
+      "desafioSenama7/1.0.0": {
+        "runtime": {
+          "desafioSenama7.dll": {}
+        }
+      }
+    }
+  },
+  "libraries": {
+    "desafioSenama7/1.0.0": {
+      "type": "project",
+      "serviceable": false,
+      "sha512": ""
+    }
+  }
+}

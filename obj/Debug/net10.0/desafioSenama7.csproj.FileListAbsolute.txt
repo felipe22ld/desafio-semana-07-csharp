@@ -1,0 +1,14 @@
+/Users/felipedias/Documents/Estartando Devs Back-end/desafioSenama7/desafioSenama7/bin/Debug/net10.0/desafioSenama7
+/Users/felipedias/Documents/Estartando Devs Back-end/desafioSenama7/desafioSenama7/bin/Debug/net10.0/desafioSenama7.deps.json
+/Users/felipedias/Documents/Estartando Devs Back-end/desafioSenama7/desafioSenama7/bin/Debug/net10.0/desafioSenama7.runtimeconfig.json
+/Users/felipedias/Documents/Estartando Devs Back-end/desafioSenama7/desafioSenama7/bin/Debug/net10.0/desafioSenama7.dll
+/Users/felipedias/Documents/Estartando Devs Back-end/desafioSenama7/desafioSenama7/bin/Debug/net10.0/desafioSenama7.pdb
+/Users/felipedias/Documents/Estartando Devs Back-end/desafioSenama7/desafioSenama7/obj/Debug/net10.0/desafioSenama7.GeneratedMSBuildEditorConfig.editorconfig
+/Users/felipedias/Documents/Estartando Devs Back-end/desafioSenama7/desafioSenama7/obj/Debug/net10.0/desafioSenama7.AssemblyInfoInputs.cache
+/Users/felipedias/Documents/Estartando Devs Back-end/desafioSenama7/desafioSenama7/obj/Debug/net10.0/desafioSenama7.AssemblyInfo.cs
+/Users/felipedias/Documents/Estartando Devs Back-end/desafioSenama7/desafioSenama7/obj/Debug/net10.0/desafioSenama7.csproj.CoreCompileInputs.cache
+/Users/felipedias/Documents/Estartando Devs Back-end/desafioSenama7/desafioSenama7/obj/Debug/net10.0/desafioSenama7.dll
+/Users/felipedias/Documents/Estartando Devs Back-end/desafioSenama7/desafioSenama7/obj/Debug/net10.0/refint/desafioSenama7.dll
+/Users/felipedias/Documents/Estartando Devs Back-end/desafioSenama7/desafioSenama7/obj/Debug/net10.0/desafioSenama7.pdb
+/Users/felipedias/Documents/Estartando Devs Back-end/desafioSenama7/desafioSenama7/obj/Debug/net10.0/desafioSenama7.genruntimeconfig.cache
+/Users/felipedias/Documents/Estartando Devs Back-end/desafioSenama7/desafioSenama7/obj/Debug/net10.0/ref/desafioSenama7.dll
